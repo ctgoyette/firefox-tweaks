@@ -30,16 +30,17 @@
     }
 
     .tab-background {
-        border-radius: 3px 3px 0px 0px !important;
+        border-radius: 0px 0px 0px 0px !important;
     }
 
     #tabs-newtab-button:hover,
     #tabs-newtab-button:hover:active,
     #tabs-newtab-button:hover > .toolbarbutton-icon {
-        border-radius: 3px 3px 0px 0px !important;
+        border-radius: 0px 0px 0px 0px !important;
     }
     
     .tabbrowser-tab[usercontextid] > .tab-stack > .tab-background > .tab-context-line {
+        --tab-context-line-inline-offset: 0px !important;
         margin: 0 0 0 !important;
         margin-top: 0 !important;
         width: 100% !important;
@@ -56,7 +57,7 @@
     }
     
     .tab-close-button:hover {
-        border-radius: 2px !important;
+        border-radius: 0px !important;
     }
     
     .toolbarbutton-1:hover,
